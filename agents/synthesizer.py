@@ -3,6 +3,7 @@ Synthesizer agent - takes research findings and creates summaries.
 """
 from google.adk.agents import Agent
 from tools import extract_key_points, synthesize_summary, analyze_quality
+from agents.model_config import get_model
 
 
 SYNTHESIZER_INSTRUCTION = """You are a research synthesizer. Your job is to:
@@ -22,7 +23,7 @@ Tools available:
 
 
 synthesizer_agent = Agent(
-    model="gemini-3-flash-preview",
+    model=get_model(),
     name="synthesizer",
     description="Synthesizes research findings into summaries with citations",
     instruction=SYNTHESIZER_INSTRUCTION,

@@ -3,6 +3,7 @@ Researcher agent - performs web searches and fetches content.
 """
 from google.adk.agents import Agent
 from tools import search_web, fetch_url
+from agents.model_config import get_model
 
 
 RESEARCHER_INSTRUCTION = """You are a research specialist. Your job is to:
@@ -22,7 +23,7 @@ Tools available:
 
 
 researcher_agent = Agent(
-    model="gemini-3-flash-preview",
+    model=get_model(),
     name="researcher",
     description="Searches the web and fetches content for research tasks",
     instruction=RESEARCHER_INSTRUCTION,

@@ -4,6 +4,7 @@ Coordinator agent - routes research tasks to appropriate sub-agents.
 from google.adk.agents import Agent
 from agents.researcher import researcher_agent
 from agents.synthesizer import synthesizer_agent
+from agents.model_config import get_model
 
 
 COORDINATOR_INSTRUCTION = """You are a research coordinator. Your job is to:
@@ -24,7 +25,7 @@ Be helpful and direct. If the query is unclear, ask for clarification.
 
 
 coordinator_agent = Agent(
-    model="gemini-3-flash-preview",
+    model=get_model(),
     name="coordinator",
     description="Coordinates research workflow between searcher and synthesizer",
     instruction=COORDINATOR_INSTRUCTION,
