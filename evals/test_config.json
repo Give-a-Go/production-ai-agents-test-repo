@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "tool_trajectory_avg_score": {
+      "threshold": 0.8,
+      "description": "Agent must follow expected tool sequence 80% of the time"
+    },
+    "response_match_score": {
+      "threshold": 0.5,
+      "description": "Final response must share 50%+ word overlap with golden answer"
+    },
+    "response_evaluation_score": {
+      "threshold": 0.7,
+      "description": "LLM judge: semantic equivalence to golden answer"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  [
+    {
+      "id": "test_001_ai_agents",
+      "query": "What are AI agents and how do they work?",
+      "expected_tool_use": [
+        {"tool_name": "search_web"},
+        {"tool_name": "fetch_url"},
+        {"tool_name": "synthesize_summary"}
+      ],
+      "reference": "AI agents are autonomous systems that can perceive their environment, make decisions, and take actions. They work by combining language models with tools to accomplish tasks."
+    }
+  ],
+  [
+    {
+      "id": "test_002_python_best_practices",
+      "query": "What are Python best practices?",
+      "expected_tool_use": [
+        {"tool_name": "search_web"},
+        {"tool_name": "fetch_url"},
+        {"tool_name": "synthesize_summary"}
+      ],
+      "reference": "Python best practices include using type hints, following PEP 8 style guidelines, writing tests, using virtual environments, and leveraging modern async patterns."
+    }
+  ],
+  [
+    {
+      "id": "test_003_climate_tech",
+      "query": "How is technology helping with climate change?",
+      "expected_tool_use": [
+        {"tool_name": "search_web"},
+        {"tool_name": "fetch_url"},
+        {"tool_name": "synthesize_summary"}
+      ],
+      "reference": "Technology helps with climate change through renewable energy advances, carbon capture technology, sustainable agriculture, and better monitoring systems."
+    }
+  ]
+]
